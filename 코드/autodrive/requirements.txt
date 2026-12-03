@@ -1,0 +1,7 @@
+# 자율주행 프로젝트 추가 의존성
+# (torch/torchvision/ultralytics/opencv-python 은 ~/.venvs/jetson 에 이미 설치됨)
+
+# RL 정책 ONNX 추론 (선택 — rl 모드에서 .onnx 쓸 때)
+onnxruntime>=1.19
+
+# numpy 는 ultralytics 와 함께 설치됨 (2.x)

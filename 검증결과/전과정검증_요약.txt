@@ -1,0 +1,28 @@
+=== 젯슨 자율주행 전과정 반복 검증 (2026-10-12 14:39:38) ===
+반복 3 회, 코드=~/autodrive
+
+[Round 1]
+  PASS 모듈 자동테스트(test_suite)
+  PASS L298N 하드웨어 PWM 실측
+  PASS 웹캠 캡처(video0)
+  PASS YOLO GPU 추론
+  PASS 알고리즘 회피(판단→L298N)
+  PASS RL 정책(avoid_policy.pt→L298N)
+
+[Round 2]
+  PASS 모듈 자동테스트(test_suite)
+  PASS L298N 하드웨어 PWM 실측
+  PASS 웹캠 캡처(video0)
+  PASS YOLO GPU 추론
+  PASS 알고리즘 회피(판단→L298N)
+  PASS RL 정책(avoid_policy.pt→L298N)
+
+[Round 3]
+  PASS 모듈 자동테스트(test_suite)
+  PASS L298N 하드웨어 PWM 실측
+  PASS 웹캠 캡처(video0)
+  PASS YOLO GPU 추론
+  PASS 알고리즘 회피(판단→L298N)
+  PASS RL 정책(avoid_policy.pt→L298N)
+
+=== 전과정 반복 검증 결과: 18 PASS / 0 FAIL (반복 3회 × 6항목) ===

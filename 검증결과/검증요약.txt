@@ -1,0 +1,8 @@
+[PASS] PyTorch CUDA 실제커널(sm_87) — Orin cap=(8, 7) torch=2.14.1+cu132 sum=26217
+[PASS] 웹캠 video0 캡처 — shape=(480, 640, 3) → cam0_raw.jpg
+[PASS] 웹캠 video1 캡처 — shape=(720, 1280, 3) → cam1_raw.jpg
+[PASS] YOLO GPU 추론 — GPU 30ms | CPU 341ms | 가속 11.3x | 검출 5
+[PASS] 방향핀 GPIO(IN1~IN4) — 핀 35/37/36/38 설정 OK
+[PASS] L298N ENA/ENB 하드웨어 PWM — forward ENA=0.6 ENB=0.6 / stop ENA=0.0 ENB=0.0
+
+결과: 6 PASS / 0 FAIL

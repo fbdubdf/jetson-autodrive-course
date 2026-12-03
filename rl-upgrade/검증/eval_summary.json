@@ -1,0 +1,37 @@
+{
+  "model": "best_model.zip",
+  "eval": {
+    "0.3": {
+      "episodes": 50,
+      "success_rate": 1.0,
+      "mean_return": 947.2,
+      "mean_conf": 0.661,
+      "mean_traveled_m": 239.64
+    },
+    "0.6": {
+      "episodes": 50,
+      "success_rate": 1.0,
+      "mean_return": 925.3,
+      "mean_conf": 0.639,
+      "mean_traveled_m": 239.32
+    },
+    "0.9": {
+      "episodes": 50,
+      "success_rate": 1.0,
+      "mean_return": 902.7,
+      "mean_conf": 0.618,
+      "mean_traveled_m": 238.91
+    },
+    "1.2": {
+      "episodes": 50,
+      "success_rate": 0.98,
+      "mean_return": 839.2,
+      "mean_conf": 0.584,
+      "mean_traveled_m": 229.83
+    }
+  },
+  "onnx": "avoid_rl.onnx",
+  "onnx_match": true,
+  "obs_dim": 9,
+  "note": "obs 정규화가 onnx에 내장됨 → 원시 obs(9) 입력"
+}
